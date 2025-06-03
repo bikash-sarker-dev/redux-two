@@ -7,7 +7,7 @@ const counterReducerSlice = createSlice({
   },
   reducers: {
     inc: (state, action) => {
-      state.value += 1;
+      state.value += action.payload;
     },
     dec: (state, action) => {
       state.value -= 1;

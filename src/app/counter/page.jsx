@@ -12,7 +12,7 @@ const CounterPage = () => {
       <div className="space-x-5">
         <h1>looping Number</h1>
         <button
-          onClick={() => dispatch(inc())}
+          onClick={() => dispatch(inc(2))}
           className="bg-amber-800 p-4 text-2xl border rounded-2xl"
         >
           +
